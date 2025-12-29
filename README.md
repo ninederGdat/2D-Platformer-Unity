@@ -1,7 +1,7 @@
 2D-Platformer-Unity
 
 ## 📌 Overview
-[cite_start]This is a personal project I developed to master the core fundamentals of **Unity** and **C# Scripting**[cite: 41, 46]. [cite_start]As a Software Engineering student with a background in .NET[cite: 39, 44], I focused on applying professional coding standards and SOLID principles to Game Development.
+This is a personal project I developed to master the core fundamentals of **Unity** and **C# Scripting**. As a Software Engineering student with a background in .NET, I focused on applying professional coding standards and SOLID principles to Game Development.
 
 ## 🚀 Key Features & Implementation
 - **Character Controller:** Built using Physics-based movement (Rigidbody2D) and custom State Machine logic.
@@ -14,7 +14,7 @@
 - **Architecture:** Simplified MVC to separate data and logic.
 
 ## 🧠 What I Learned
-- [cite_start]How to bridge the gap between **ASP.NET Core logic** and **Game Loop architecture**[cite: 44, 46].
+-How to bridge the gap between **ASP.NET Core logic** and **Game Loop architecture**.
 - Managing memory through efficient GameObject usage (avoiding memory leaks).
 - Debugging complex interactions between Unity components.
 
